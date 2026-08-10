@@ -1,0 +1,50 @@
+
+body {
+    background-color: grey;
+}
+
+.header {
+    text-align: center;
+    background-color: black;
+    color: white;
+    padding: 60px;
+}
+
+.navigation {
+    background-color: black;
+    color: white;
+    margin-top: 5px;
+}
+.page {
+    display: inline-block;
+    text-align: center;
+    padding-left: 300px;
+}
+
+.information {
+    margin-top: 5px;
+    color: white;
+    padding: 30px;
+    background-color: black;
+    width: 350px;
+    display: inline-block;
+    padding-bottom: 10px;
+}
+
+.cheese {
+    display: inline-block;
+    text-align: center;
+    background-color: black;
+    width: 100%;
+
+}
+
+
+.faq {
+    display: inline-block;
+    text-align: center;
+    background-color: black;
+    width: 520px;
+    vertical-align: top;
+}
+
