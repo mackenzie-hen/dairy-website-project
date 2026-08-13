@@ -1,6 +1,7 @@
 
 body {
     background-color: grey;
+    vertical-align: top;
 }
 
 .header {
@@ -18,33 +19,32 @@ body {
 .page {
     display: inline-block;
     text-align: center;
-    padding-left: 300px;
+    padding-left: 10px;
+    padding-right: 10px;
+    background-color: white;
+    
 }
 
 .information {
     margin-top: 5px;
     color: white;
     padding: 30px;
-    background-color: black;
-    width: 350px;
-    display: inline-block;
-    padding-bottom: 10px;
 }
 
 .cheese {
     display: inline-block;
     text-align: center;
-    background-color: black;
-    width: 100%;
-
+    vertical-align: top;
+    width: 40%;
+    margin: 5px;
 }
 
 
 .faq {
+  
     display: inline-block;
     text-align: center;
-    background-color: black;
-    width: 520px;
-    vertical-align: top;
+    width: 50%;
+    margin: 5px;
 }
 
