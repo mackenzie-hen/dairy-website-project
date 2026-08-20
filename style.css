@@ -1,14 +1,18 @@
 
 body {
-    background-color: grey;
     vertical-align: top;
 }
 
 .header {
+    margin: auto;
+    width: 50%;
     text-align: center;
-    background-color: black;
     color: white;
     padding: 60px;
+    background-image: url(./photos/cowfield1.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
 }
 
 .navigation {
@@ -26,9 +30,9 @@ body {
 }
 
 .information {
-    margin-top: 5px;
-    color: white;
+    color: black;
     padding: 30px;
+    background-color: grey;
 }
 
 .cheese {
@@ -48,4 +52,3 @@ body {
     padding-left: 20px;
     padding-right: 20px;
 }
-
