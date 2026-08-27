@@ -1,56 +1,97 @@
+@import url('https://fonts.googleapis.com/css?family=Alatsi');
+
 
 body {
-    vertical-align: top;
-    background-color: rgb(142, 162, 101);
-    font-family:Arial, Helvetica, sans-serif;
+    background-color: rgb(209, 227, 226);
+    color: rgb(62, 56, 76);
 }
 
+
+
 .header {
-    margin: auto;
-    width: 50%;
-    text-align: center;
-    color: white;
-    padding: 60px;
     background-image: url(./photos/cowfield1.jpg);
+    height: 300px;
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
+    font-family: 'Alatsi';
+    font-size: 30px;
 }
 
-.navigation {
-    background-color: black;
+.header-text {
     color: white;
+    position: absolute;
+    width: 100%;
     text-align: center;
-}
-.page {
-    display: inline-block;
-    text-align: center;
-    padding-left: 20%;
-    padding-right: 20%;
-    
+    padding-top: 100px;
 }
 
-.information {
-    color: black;
-    padding: 30px;
-    background-color: grey;
-}
-
-.cheese {
-    display: inline-block;
-    text-align: center;
-    vertical-align: top;
-    width: 40%;
-    padding-left: 20px;
-    padding-right: 20px;
+nav {
+    text-align: right;
+    margin-top: 10px;
+    background-color: rgb(153, 169, 145);
+    padding-top: 5px;
+    padding-bottom: 5px;
     font-size: 20px;
 }
 
+a {
+    color: black;
+    text-decoration: underline;
+    padding-right: 20px;
+}
+
+
+.information {
+    width: 60%;
+    text-align: center;
+    margin: auto;
+}
+
+.about {
+    display: inline-block;
+    width: 45%;
+    text-align: center;
+    vertical-align: top;
+} 
 
 .faq {
     display: inline-block;
+    width: 45%;
     text-align: center;
-    width: 50%;
-    padding-left: 20px;
-    padding-right: 20px;
+    vertical-align: top;
+}
+
+.bottom-photos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    width: 80%;
+    margin: auto;
+}
+
+.card {
+    
+}
+
+.bar {
+    margin-top: 10px;
+    background-color: rgb(153, 169, 145);
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+}
+
+.footer {
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: auto;
+  background-image: url(./photos/cowfield2.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: white;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  padding-left: 15px;
 }
